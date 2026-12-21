@@ -1,19 +1,20 @@
 # NvidiaVibranceToggle
-> this project has not been properly tested on Nvidia hardware yet 
+> this tool has been tested on an rtx 3070
 
 A lightweight tool for switching between two NVIDIA Digital Vibrance values with one click.
 
 ## Usage
+1. Download and extract the .zip from the releases tab
 
-1. Set your preferred default Digital Vibrance value in NVIDIA Control Panel.
-2. Run the application with the `-v` argument to configure the second value:
+2. Set your preferred default Digital Vibrance value in NVIDIA Control Panel.
+3. Run the application with the `-v` argument to configure the second value:
 
    ```powershell
    .\NvidiaVibranceToggle.exe -v
    ```
 
-3. Select your display and enter the second vibrance value.
-4. Launch the application without arguments to switch between the two configured values:
+4. Select your display and enter the second vibrance value.
+5. Launch the application without arguments to switch between the two configured values:
 
    ```powershell
    .\NvidiaVibranceToggle.exe
